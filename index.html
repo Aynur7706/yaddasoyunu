@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Yaddaş Oyunu — Cullut Edition</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>🧠 Yaddaş Oyunu</h1>
+    <div class="stats">
+      <div>🔢 Hərəkətlər: <span id="moves">0</span></div>
+      <div>⭐ Xal: <span id="score">0</span></div>
+      <div>🔥 Ardıcıl: <span id="streak">0</span></div>
+    </div>
+    <div class="controls">
+      Səviyyə:
+      <select id="size">
+        <option value="12">Asan (6 cüt)</option>
+        <option value="16" selected>Orta (8 cüt)</option>
+        <option value="20">Çətin (10 cüt)</option>
+      </select>
+      <button id="resetBtn">Yenilə</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="board" class="board"></div>
+  </main>
+<div id="resultModal" class="modal hidden">
+  <div class="modal-content">
+    <h2>🎉 Təbriklər!</h2>
+    <p id="resultText"></p>
+    <button id="closeModal">Yenidən Oyna</button>
+  </div>
+</div>
+
+  <footer class="foot">
+    <p>Qayda: 2 kart aç, eynidirsə — cüt qalır və <strong>xal</strong> yazılır. Səhvsiz ard-arda tapdıqların <strong>ardıcıl</strong> sayını artırır.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
